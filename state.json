@@ -175,10 +175,10 @@
     "Milka": 180,
     "Canberro": 163,
     "Nobuyuki": 152,
-    "Grooot": 167,
+    "Grooot": 168,
     "Sailex": 159,
     "Mantarochen": 170,
-    "Cipher": 94
+    "Cipher": 121
   },
   "baseline": {
     "overlord": 0,
@@ -356,11 +356,12 @@
     "Milka": 180,
     "Canberro": 163,
     "Nobuyuki": 152,
-    "Grooot": 165,
+    "Grooot": 168,
     "Sailex": 159,
-    "Mantarochen": 170
+    "Mantarochen": 170,
+    "Cipher": 121
   },
-  "last_post_date": "2026-12-27",
+  "last_post_date": "2026-12-28",
   "announced_members": {
     "EBLOCRUSHER": "2025-10-11",
     "EINHORNERSINDROSA": "2025-10-11",
