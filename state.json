@@ -175,9 +175,10 @@
     "Milka": 180,
     "Canberro": 163,
     "Nobuyuki": 152,
-    "Grooot": 165,
+    "Grooot": 167,
     "Sailex": 159,
-    "Mantarochen": 170
+    "Mantarochen": 170,
+    "Cipher": 94
   },
   "baseline": {
     "overlord": 0,
@@ -433,6 +434,7 @@
     "Canberro": "2026-02-04",
     "Grooot": "2026-12-13",
     "Mantarochen": "2026-12-13",
-    "Sailex": "2026-12-13"
+    "Sailex": "2026-12-13",
+    "Cipher": "2026-12-27"
   }
 }
