@@ -177,8 +177,9 @@
     "Nobuyuki": 152,
     "Grooot": 168,
     "Sailex": 159,
-    "Mantarochen": 170,
-    "Cipher": 121
+    "Mantarochen": 171,
+    "Cipher": 121,
+    "CardCaster": 126
   },
   "baseline": {
     "overlord": 0,
@@ -436,6 +437,7 @@
     "Grooot": "2026-12-13",
     "Mantarochen": "2026-12-13",
     "Sailex": "2026-12-13",
-    "Cipher": "2026-12-27"
+    "Cipher": "2026-12-27",
+    "CardCaster": "2026-12-28"
   }
 }
