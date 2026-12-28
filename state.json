@@ -178,7 +178,7 @@
     "Grooot": 168,
     "Sailex": 159,
     "Mantarochen": 171,
-    "Cipher": 121,
+    "Cipher": 150,
     "CardCaster": 126
   },
   "baseline": {
@@ -359,10 +359,11 @@
     "Nobuyuki": 152,
     "Grooot": 168,
     "Sailex": 159,
-    "Mantarochen": 170,
-    "Cipher": 121
+    "Mantarochen": 171,
+    "Cipher": 150,
+    "CardCaster": 126
   },
-  "last_post_date": "2026-12-28",
+  "last_post_date": "2026-12-29",
   "announced_members": {
     "EBLOCRUSHER": "2025-10-11",
     "EINHORNERSINDROSA": "2025-10-11",
